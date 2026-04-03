@@ -1,0 +1,81 @@
+.moviePoster-container{
+    width: 100%;
+    margin-top: 30px;
+}
+.gifContainer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+}
+.gifContainer img{
+    width: 50px;
+}
+.moviePoster-container .moviePoster{
+    border-radius: 8px;
+    overflow: hidden;
+    width: 90%;
+    margin-bottom: 20px;
+}
+.moviePoster .posterimg{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.moviePoster .ratings{
+    background-color: #161616;
+    color: #cfcfcf;
+    padding: 10px;
+    margin-top: -5px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.moviePoster .movie-name{
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.arrow {
+    position: absolute;
+    top: 35%;
+    border-radius: 50%;
+    border: solid 1px #fff;
+}
+.arrowIcon{
+    color: #2b1c1e;
+    font-size: 35px;
+}
+.right {
+    right: 0%;
+}
+.left{
+    left: 2%;
+}
+
+@media screen and (max-width : 560px) {
+    .moviePoster-container .moviePoster{
+        width: 95%;
+    }
+    .moviePoster .posterimg{
+        height: 200px;
+    }
+    .moviePoster .movie-name{
+        font-size: 1rem;
+    }
+    .moviePoster .genre{
+        font-size: 0.8rem;
+    }
+    .arrow {
+        top: 30%;
+    }
+    .arrowIcon{
+        color: #d86474;
+    }
+    
+}

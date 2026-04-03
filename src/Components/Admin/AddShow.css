@@ -1,0 +1,36 @@
+.addmoviesCont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.addShow-form{
+    width: 50%;
+}
+.addShow-form .heading{
+    color: #7a7a7a;
+    text-transform: capitalize;
+    margin: 10px 0px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.flex{
+    align-items: center;
+}
+
+.flex .timeinp{
+    border-radius: 8px;
+    border: solid 1px #cacaca;
+    font-size: 1rem;
+    padding:  6px 10px;
+}
+
+.timeflex{
+    flex-wrap: wrap;
+}
+
+.submitBtn img{
+    width: 50px;
+    height: 50px;
+}

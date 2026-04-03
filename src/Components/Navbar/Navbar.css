@@ -1,0 +1,241 @@
+.alink{
+    text-decoration: none;
+}
+.navbar-container{
+    position: sticky;
+    top: 0;
+    background-color: #424253;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+    z-index: 50;
+}
+
+.profileContainer{
+    width: 40%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    border: solid 1px #949494;
+    box-shadow: 0px 10px 20px #00000094;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 80;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.profileContainer .profile{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profileContainer .profile{
+    font-size: 5rem;
+    color: #d3d3da;
+}
+.profileContainer .userInfo{
+    width: 75%;
+}
+
+.profileContainer .close{
+    display: flex;
+    justify-content: right;
+    margin-bottom: -15px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ee5c5c;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    color: #fff;
+    padding: 3px;
+    cursor: pointer;
+}
+.profileContainer .name{
+    margin-bottom: 5px;
+}
+.profileContainer .logoutBtn{
+    padding: 5px 10px;
+    background-color: #f59c9c;
+    border: solid 1px #853d49;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+.profileContainer .logoutBtn:hover{
+    background-color: #fa4e6b;
+}
+
+.navbar-container .navleft{
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 15px;
+}
+
+.navbar-container .navright{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    width: 40%;
+    gap: 20px;
+}
+
+.navleft .logoName{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    margin-right: 20px;
+}
+.logoName .name{
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #fff;
+    font-family: 'Unica One', cursive;
+}
+.search-container{
+    width: 60%;
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.res-search-container{
+    display: none;
+}
+.search-container input{
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: none;
+}
+input:focus{
+    outline: none;
+}
+.search-btn{
+    position: absolute;
+    right: 0%;
+    font-size: 1rem;
+    padding: 8px;
+    background-color: #fa4e6b;
+    width: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+.navright .navlink{
+    cursor: pointer;
+    color: #fff;
+}
+.navlink:hover{
+    color: #ff8196;
+}
+.icon{
+    color: #fff;
+}
+.navright #location{
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: none;
+    font-size: 1rem;
+    background-color: #f0f0f8;
+}
+select:focus{
+    outline: none;
+}
+
+.navright .profile{
+    font-size: 2rem;
+    color: #f0f0f8;
+    cursor: pointer;
+}
+.navright .login-btn{
+    padding: 5px 15px;
+    border: solid 1px #666685;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    background-color: #fa4e6b;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+.login-btn:hover{
+    box-shadow: 0px 4px 10px #d64e4ea2;
+    border-color: #f59c9c;
+}
+.login-btn:active{
+    box-shadow: none;
+    transform: translateY(1px);
+}
+
+@media screen and (max-width : 560px) {
+    .navbar-container{
+        padding: 10px;
+        z-index: 50;
+    }
+    .navbar-container .navleft{
+        width: auto;
+    }
+    .navbar-container .navleft .search-container{
+        display: none;
+    }
+    
+    .navbar-container .navright{
+        width: auto;
+    }
+    .res-search-container{
+        display: flex;
+        background-color: #666685;
+        padding: 10px;
+        position: sticky;
+        top: 6%;
+        z-index: 50;
+    }
+    .res-search-container .search-btn{
+        position: static;
+        font-size: 1rem;
+        padding: 10px;
+        background-color: #fa4e6b;
+        width: 15%;
+        border: none;
+        cursor: pointer;
+        color: #fff;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    .res-search-container input{
+        width: 85%;
+        padding: 10px;
+        font-size: 1rem;
+        border: none;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+    .res-search-container form{
+        width: 100%;
+    }
+    .profileContainer{
+        width: 90%;
+        top: 15%;
+    }
+}

@@ -1,0 +1,154 @@
+.theatre-container{
+    margin: 15px 60px;
+}
+
+.theatre-container .theatreHeader{
+    height: 80px;
+    border-radius: 15px;
+    padding: 20px;
+    background-blend-mode: color;
+    background-color: #000000b4;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.theatreHeader .movieName{
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #fff;
+}
+.theatreHeader .genre{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.theatreHeader .genre .pills{
+    border: solid 1px #acacac;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 50px;
+    color: #acacac;
+}
+
+
+.theatrelist-cont{
+    border: solid 1px #bbbbbb;
+    margin-top: 15px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.theatrelist-cont .theatrelist-header{
+    position: sticky;
+    top: 0;
+    border-bottom: solid 1px #cecece;
+    padding: 10px;
+    background-color: #f4f4f8;
+}
+.theatrelist-header .date-cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    background-color: #ff5b76;
+    width: 50px;
+    padding: 5px;
+    border-radius: 8px;
+    color: #fff;
+}
+.date-cont .day{
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+.date-cont .dateNumber{
+    font-size: 1.1rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+.theatre-list{
+    height: 350px;
+    overflow-y: scroll;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+.theatre-list .theatreCard {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 25px;
+    border-radius: 0px;
+    border: none;
+    border-bottom: solid 1px #c2c2c2;
+}
+.theatreCard .theatreName{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #2c2c2c;
+    width: 30%;
+}
+.theatreName .name{
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.theatreName .faci{
+    font-size: 0.8rem;
+}
+.theatreAddr{
+    font-size: 0.8rem;
+    color: #505050;
+    cursor: pointer;
+}
+
+.theatreCard .showTiming{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.showTiming .time{
+    border: solid 1px #6cc55b;
+    color: #6cc55b;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+.showTiming .alink{
+    text-decoration: none;
+}
+.showTiming .time:hover{
+    background-color: #6cc55b;
+    color: #fff;
+}
+
+@media screen and (max-width : 560px) {
+    .theatre-container{
+        margin: 15px;
+    }
+    .theatre-list{
+        height: 520px;
+    }
+    .theatre-list .theatreCard {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px;
+    }
+    .theatre-list .theatreCard .theatreName{
+        width: 100%;
+    }
+    .theatre-list .theatreCard .showTiming{
+        width: 100%;
+        justify-content: left;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .showTiming .time{
+        border: solid 1px #6cc55b;
+        color: #6cc55b;
+        padding: 8px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        cursor: pointer;
+    }
+}

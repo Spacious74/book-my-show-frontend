@@ -1,0 +1,144 @@
+.authContainer{
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hello{
+    width: 30%;
+    text-align: right;
+}
+.form{
+    padding: 1rem 1.5rem;
+    background-color: #fff;
+    border-radius: 15px;
+    border: solid 1px #b3b3b3;
+    box-shadow: 0px 10px 40px #0500051e;
+}
+.loginForm{
+    width: 40%;
+}
+.form .heading{
+    font-size: 1.2rem;
+    color: #2A57D3;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.input-field{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.input-field label{
+    color: #7a7a7a;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.input-field input{
+    font-size: 1.2rem;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: solid 1px #c9c9c9;
+}
+.input-field input:focus{
+    outline : none;
+}
+.form .submitBtn{
+    font-size: 1rem;
+    width: 100%;
+    padding: 10px ;
+    border-radius: 10px;
+    border: none;
+    background-color: #2A57D3;
+    color: #fff;
+    letter-spacing: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.form .loadsubmitBtn{
+    background-color: #ffffff;
+    border: solid 1px #808080;
+    color: #242424;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.loadsubmitBtn img{
+    width: 40px;
+}
+
+
+.regLink{
+    text-align: center;
+    margin: 10px 0;
+}
+.changeLink{
+    color: #2A57D3;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logalertmsg{
+    font-size: 1rem;
+    background-color: #ffefef;
+    padding: 1rem;
+    border-radius: 10px;
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    color: #9c0000;
+    margin-bottom: 10px;
+    border: solid 1px #eeb3b3;
+    position: absolute;
+    top: 12%;
+    overflow: hidden;
+    width: 35%;
+    margin: auto;
+}
+.close-btn{
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: 35px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 6px;
+}
+.line{
+    width: 0%;
+    height: 4px;
+    background-color: #f58181;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    animation: slide 5s linear;
+}
+@keyframes slide {
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 560px) {
+    .loginForm{
+        width: 80%;
+        margin-bottom: 10rem;
+    }
+    .authContainer .logalertmsg{
+        margin-bottom: 10px;
+        border: solid 1px #eeb3b3;
+        position: absolute;
+        top: 15%;
+        overflow: hidden;
+        width: 85%;
+        margin: auto;
+    }
+}

@@ -1,0 +1,101 @@
+.filter-container{
+    margin-top: 50px;
+    width: 23%;
+}
+
+.filter-container .heading{
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 20px ;
+    color: #444444;
+}
+
+.language{
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.filter-container .head{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.filter-container .head .clearFilter{
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #777777;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.language .langPills{
+    border: solid 1px #d6d6d6;
+    border-radius: 8px;
+    display: inline-block;
+    margin-right: 20px;
+    padding: 8px 15px;
+    color: #ff4970;
+    cursor: pointer;
+}
+
+.genreSelect{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+.genreSelect #genre{
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: solid 1px #cacaca;
+}
+
+.genreSelect select option{
+    padding: 5px 0px;
+    font-size: 1rem;
+}
+
+@media screen and (max-width: 560px) {
+    .filter-container{
+        margin-top: 0px;
+        width: 100%;
+        display: flex;
+        background-color: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    .filter-container .language{
+        width: 50%;
+        background-color: #fff;
+        border-right: solid 1px #dbdbdb;
+        border-radius: 0px;
+        padding: 5px;
+        margin-bottom: 0px;
+    }
+    .filter-container .head{
+        margin-bottom: 10px;
+    }
+    .language .flexlang{
+        display: flex;
+        gap: 5px;
+    }
+    .language .langPills{
+        margin-right: 0px;
+        padding: 8px;
+        color: #ff4970;
+    }
+
+    .filter-container .genreSelect{
+        width: 50%;
+        padding: 5px;
+    }
+    .filter-container .heading{
+        display: none;
+    }
+}
+

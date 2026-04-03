@@ -1,0 +1,20 @@
+.movies-container {
+    margin-top: 40px;
+    padding: 10px 60px; 
+}
+.movies-container .heading{
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+
+
+@media screen and (max-width: 560px) {
+    .carousel-container .my-carousel img{
+        width: 150%;
+        object-fit: cover;
+    }
+    .movies-container{
+        padding: 10px;
+    }
+}

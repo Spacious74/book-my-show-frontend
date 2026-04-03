@@ -1,0 +1,74 @@
+.admoviePoster-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 10px;
+}
+.admoviePoster-container .admoviePoster{
+    width: 20%;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #fff;
+    border: solid 1px #cacaca;
+}
+.admoviePoster .adposterimg{
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.admoviePoster .admovie-name{
+    margin-top: 5px;
+}
+.admoviePoster .adBtns{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    gap: 5px;
+}
+.adBtns .adbtn{
+    width: 50%;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.adBtns .del{
+    color: #df4f4f;
+    border: solid 2px #df4f4f;
+    background-color: #fff;
+}
+.adBtns .del:hover{
+    background-color: #df4f4f;
+    color: #fff;
+}
+
+.adBtns .upd{
+    color: #4f65df;
+    border: solid 2px #4f65df;
+    background-color: #fff;
+}
+.adBtns .upd:hover{
+    background-color: #4f65df;
+    color: #fff;
+}
+
+.addmovieBtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #e8eaf0 !important;
+    border: solid 2px #92a0cc !important;
+    color: #4f65df;
+    text-decoration: none;
+}
+.addmovieBtn span{
+    font-size: 4rem;
+}
+.addmovieBtn:hover{
+    background-color: #d0d6e9 !important;
+}

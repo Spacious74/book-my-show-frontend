@@ -1,0 +1,44 @@
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.flex .input-field{
+    width: 49%;
+}
+.registerForm{
+    width: 45%;
+}
+.regalert{
+    background-color: #efefff;
+    color: #001d9c;
+    border: solid 1px #9696ff;
+    width: 35%;
+    margin: auto;
+}
+
+.regalert .line{
+    background-color: #819cf5;
+    animation: slide 5s linear;
+}
+
+@media screen and (max-width: 560px) {
+    .registerForm{
+        width: 80%;
+        margin-bottom: 3rem;
+    }
+    .authContainer .logalertmsg{
+        margin-bottom: 10px;
+        border: solid 1px #0066ff;
+        background-color: #eff2ff;
+        color: #001d9c;
+        position: absolute;
+        top: 15%;
+        overflow: hidden;
+        width: 85%;
+        margin: auto;
+    }
+    .flex .input-field{
+        width: 100%;
+    }
+}

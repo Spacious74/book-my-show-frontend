@@ -1,0 +1,42 @@
+.allmovie-outer{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 60px 0px 60px;
+}
+
+.allMovieContainer{
+    margin-top: 50px;
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    overflow-y: scroll;
+    height: 80vh;
+}
+
+.allMovieContainer .moviePoster{
+    width: 23%;
+    margin-bottom: 25px;
+}
+
+.allMovieContainer .posterimg{
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+}
+
+@media screen and (max-width: 560px) {
+    .allmovie-outer{
+        flex-direction: column;
+        padding: 15px;
+    }
+    .allmovie-outer .allMovieContainer{
+        width: 100%;
+        margin-top: 20px;
+    }
+    
+    .allMovieContainer .moviePoster{
+        width: 45%;
+        margin-bottom: 25px;
+    }
+
+}

@@ -1,0 +1,177 @@
+.paymentCont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.backBtn{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    padding: 10px;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+}
+
+.paymentForm{
+    border: dashed 2px #808080;
+    padding: 25px;
+    border-radius: 15px;
+    width: 40%;
+    background-color: #fff;
+    box-shadow: 0px 10px 40px #00000018;
+}
+
+.paymentForm .mInfo{
+    padding: 20px;
+    color: #fff;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #f56b89, #523c3c);
+    margin-bottom: 20px;
+}
+
+.mInfo .movieName{
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.paymentForm .ubox{
+    border-bottom: solid 1px #e2e2e2;
+    margin-bottom: 20px;
+}
+
+.paymentForm .fieldval{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.payBtnContainer .priceField{
+    width: 45%;
+    margin-bottom: 0px;
+}
+
+
+.fieldval input{
+    text-align: right;
+    background-color: transparent;
+    border: none;
+    color: #ff5479;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.nfieldval{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.emailfield{
+    width: 100%;
+}
+
+.nfieldval span{
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: #707070;
+}
+
+.nfieldval .tel-input{
+    border: solid 1px #929292;
+    padding: 5px 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+}
+
+.fieldval .fvalue{
+    font-weight: 600;
+    color: #363636;
+}
+
+.paymentForm .payBtnContainer{
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    border-top: solid 1px #e2e2e2;
+    padding-top: 20px;
+}
+.payBtnContainer .payBtn{
+    padding: 10px 20px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff5479;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.payBtn:hover{
+    box-shadow: 0px 5px 15px #882e4131,
+    0px 2px 5px #8b2f4341,
+    inset 2px 5px 5px #ff7e9a;
+}
+
+.payBtn:active{
+    box-shadow: none;
+    transform: scale(0.99);
+}
+.paymentCont .backBtn{
+    background-color: #fff;
+    letter-spacing: 2px;
+    border-radius: 7px;
+    border: solid 1px #cacaca;
+}
+.paymentCont .backBtn:hover{
+    
+    box-shadow: 0px 3px 10px #0000001c;
+}
+.paymentCont .backBtn:active{
+    box-shadow: none;
+}
+
+@media screen and (max-width : 560px) {
+    .paymentCont{
+        padding: 20px;
+        width: 95%;
+    }
+    .paymentForm .mInfo{
+        padding: 10px;
+    }
+    .paymentForm{
+        width: 100%;
+        padding: 15px;
+    }
+    .flex{
+        flex-direction: column;
+    }
+    .nfieldval{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .paymentForm .payBtnContainer{
+        flex-direction: column;
+    }
+    .payBtnContainer .priceField{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .paymentForm .logalertmsg{
+        width: 80%;
+        margin-left: -10px;
+    }
+}

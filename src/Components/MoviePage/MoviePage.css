@@ -1,0 +1,163 @@
+.moviePageContainer{
+    width: 100%;
+}
+
+.mg{
+    margin: 30px 60px;
+}
+
+.moviePageContainer .backImg{
+    border-radius: 15px;
+    height: 75vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.backImg .movieinfo{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: linear-gradient(90deg, #141414 25%, #fa000000 100%);
+    width: 100%;
+    backdrop-filter: blur(2px);
+    padding: 20px 60px;
+    height: 100%;
+}
+
+.movieinfo .info{
+    color: #fff;
+}
+.movieinfo .tiltCard{
+    width: 25%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.movieinfo img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: solid 1px #cecece;
+}
+
+
+.movieinfo .info .commonInfo{
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.movieinfo .info .movieName{
+    font-size: 2rem;
+}
+
+.movieinfo .reviewBtn{
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: solid 1px #cecece;
+    background-color: #494949;
+    color: #fff;
+    cursor: pointer;
+}
+
+.movieinfo .info .pills{
+    background-color: #cecece;
+    color: #494949;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.bookBtn{
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #fff;
+    background-color: #ff3d5d;
+    border: solid 1px #00000000;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.bookBtn:hover{
+    border: solid 1px #fff;
+    box-shadow: 0px 0px 10px #FA4E6B;
+}
+.bookBtn:active{
+    transform: translateY(2px);
+    box-shadow: none;
+}
+
+
+.aboutMovie{
+    width: 70%;
+}
+.aboutMovie .aboutTxt{
+    line-height: 25px;
+}
+.moviePageContainer .heading{
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.castContainer .castCard{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    flex-wrap: wrap;
+}
+
+.castCard .castNames{
+    background-color: #d7d6fc;
+    color: #18188d;
+    padding: 15px;
+    border-radius: 10px;
+}
+.notRelMsg{
+    font-size: 1.1rem;
+    color: #FA4E6B;
+}
+
+@media screen and (max-width : 560px) {
+    .moviePageContainer .mg{
+        margin: 0px;
+    }
+
+    .moviePageContainer .backImg{
+        border-radius: 0px;
+        height: 90vh;
+    }
+
+    .backImg .movieinfo{
+        display: flex;
+        align-items: center;
+        background: #000000c4;
+        backdrop-filter: blur(3px);
+        flex-direction: column;
+        gap: 10px;
+        padding: 30px;
+    }
+    .backImg .tiltCard{
+        width: 100%;
+        margin-top: 30px;
+    }
+    .moviePageContainer .rmg{
+        margin: 20px;
+        width: 90%;
+    }
+    .movieinfo .info{
+        width: 100%;
+    }
+    .movieinfo .info .reviewBtn{
+        display: none;
+    }
+    .movieinfo img{
+        height: 450px;
+    }
+
+}

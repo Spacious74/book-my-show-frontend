@@ -1,0 +1,43 @@
+.adminContainer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.adminnav{
+    background-color: #2c2c44;
+    padding: 10px 20px;
+}
+.adminnav .logoName{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.adminContainer .sideBar{
+    width: 20%;
+    height: 90vh;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+.adminContainer .infoContainer{
+    width: 80%;
+    overflow-y: scroll;
+    height: 90vh;
+    padding-left: 20px;
+}
+.adminContainer .sideBar .heading{
+    margin:  30px 0px;
+    padding: 0px 20px;
+    font-size: 1.3rem;
+}
+.adminContainer .sideBar .sideBtns{
+    padding: 15px 20px;
+    font-size: 1rem;
+    text-align: left;
+    border: none;
+    background-color: transparent;
+}
+
+.adminContainer .sideBar .sideBtns:hover{
+    background-color: #eaeaf5;
+}

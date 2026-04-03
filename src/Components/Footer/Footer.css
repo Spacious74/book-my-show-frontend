@@ -1,0 +1,65 @@
+.footerContainer{
+    background-color: #424253;
+    box-shadow: 0px -20px 40px #fa4e6b71;
+    margin-top: 40px;
+    border-top: solid 2px #fa4e6b;
+    width: 100%;
+}
+
+.footerContainer .lastLine{
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    border-top: solid 1px #adadad;
+}
+
+.footerContainer .contact{
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footerContainer .contact .contact-links{
+    display: flex;
+    justify-content: right;
+    width: 50%;
+    gap: 30px;
+}
+.contact .contact-links .clink{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.footerContainer .contact .logoName{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    gap: 10px;
+}
+
+@media screen and (max-width: 560px) {
+    .footerContainer{
+        margin-top: 50px;
+    }
+    .footerContainer .contact{
+        flex-direction: column;
+        padding: 15px;
+    }
+    .footerContainer .contact .contact-links{
+        flex-direction: column;
+        width: 100%;
+        justify-content: left;
+        gap: 15px;
+    }
+    .footerContainer .contact .contact-links .clink{
+        gap: 10px;
+    }
+    .footerContainer .contact .logoName{
+        margin: 15px 0px;
+    }
+    
+}

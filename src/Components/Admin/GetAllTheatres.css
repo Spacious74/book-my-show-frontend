@@ -1,0 +1,115 @@
+.allTheatres{
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+}
+.showOfmovie{
+    position: relative;
+    background-color: #fff;
+    padding: 20px;
+    border: solid 1px #cacaca;
+    box-shadow: 0px 8px 15px #0000004b;
+    border-radius: 20px;
+    position: absolute;
+    width: 60%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+.showOfmovie .close{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    border: none;
+    background-color: #ec7575;
+    color: #fff;
+}
+.showOfmovie .theatreName{
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+.showOfmovie .movieCont{
+    margin-bottom: 10px;
+    border-top: solid 1px #cacaca;
+    padding: 10px;
+}
+.showOfmovie .movieTiming{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+.movieTiming  .timePills{
+    border: solid 1px #b9b9b9;
+    padding: 5px 10px;
+    color: #9c9c9c;
+    font-size: 0.8rem;
+}
+
+
+.admintheatreCard{
+    background-color: #ffffff;
+    border: solid 1px #cacaca;
+    padding: 20px;
+    border-radius: 10px;
+    width: 35%;
+}
+.addtheatreCard{
+    border: solid 2px #bbd5e7;
+    background-color: #e2eef7;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+    color: #4e80c2;
+    text-decoration: none;
+}
+.addtheatreCard:hover{
+    background-color: #d4e7f5;
+}
+.addtheatreCard .plus{
+    font-size: 2.3rem;
+    font-weight: bolder;
+}
+.admintheatreCard .name{
+    font-size: 1.1rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+.admintheatreCard .faci{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #51b622;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+.admintheatreCard .showBtn{
+    padding: 5px 15px;
+    margin-top: 5px;
+    font-size: 1rem;
+    margin-right: 10px;
+    cursor: pointer;
+    background-color: #639aca;
+    border: solid 1px #094e8a;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.admintheatreCard .getshowBtn{
+    background: #fff;
+    color: #639aca;
+    border: solid 1px #639aca;
+}

@@ -1,0 +1,250 @@
+.fxcn{
+    display: flex;
+    align-items: center;
+}
+.hallHeader{
+    background-color: #1F2533;
+    padding: 20px 30px;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+}
+.hallHeader .hallLeft{
+    gap: 30px;
+}
+.hallLeft .nameAndInfo .ticket-summary{
+    gap: 10px;
+    color: #bdbdbd;
+}
+.hallLeft .backIcon{
+    font-size: 1.3rem;
+    color: #fff;
+    cursor: pointer;
+}
+.backIcon .alink{
+    text-decoration: none;
+    color: #fff;
+}
+.hallLeft .nameAndInfo .movieName{
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 5px;
+}
+.seatandticket{
+    gap: 20px;
+}
+.seatandticket .seatnocont{
+    gap: 10px;
+    color: #fff;
+}
+.noOfTickets{
+    border: solid 1px #bdbdbd;
+    font-size: 1rem;
+    padding: 6px 20px;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.theatre-system{
+    flex-direction: column;
+}
+.theatre-system .screen{
+    margin: 20px 0px;
+}
+.theatre-system .screen .screeninfo{
+    text-align: center;
+    color: #808080;
+    font-size: 0.8rem;
+}
+
+.seatContainer{
+    width: 70%;
+    box-sizing: border-box;
+}
+
+.seatContainer .boxRow{
+    align-items: end;
+    justify-content: center;
+    gap: 5px;
+    position: relative;
+}
+.seatPrice{
+    position: absolute;
+    left: -15%;
+    color: #acacac;
+}
+.box{
+    width: 25px;
+    height: 25px;
+    accent-color: #3da03d;
+}
+.alphbox{
+    margin-bottom: 4px;
+    min-width: 25px;
+    justify-content: center;
+}
+
+.showTimeheader{
+    background-color: #fff;
+    justify-content: space-between;
+    padding: 10px 80px;
+}
+.showTimeheader .boxInfoCont{
+    gap: 20px;
+}
+.boxInfoCont .inBoxInfo{
+    gap: 10px;
+}
+.inBoxInfo span{
+    font-size: 0.9rem;
+}
+.inBoxInfo .inbox{
+    width: 20px;
+    height: 20px;
+    border: solid 1px #aaaaaa;
+    border-radius: 3px;
+}
+.disabled-box{
+    width: 25px;
+    height: 25px;
+    border: solid 1px #cacaca;
+    justify-content: center;
+    color: #acacac;
+    border-radius: 3px;
+}
+.bookedbox{
+    margin-bottom: 3px;
+    margin-left: -2px;
+}
+.showTimeheader .showTiming{
+    gap: 20px;
+}
+
+.payBtnCont{
+    background-color: #ffffff;
+    border: solid 1px #cacaca;
+    justify-content: center;
+    padding: 5px 0px;
+    border-radius: 10px;
+    gap: 20px;
+    position: sticky;
+    bottom: 0%;
+    z-index: 50;
+}
+.message{
+    background-color: #2b2b2c;
+    border-radius: 10px;
+    border: solid 1px #cacaca;
+    display: inline;
+    color: #fff;
+    padding: 10px 20px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.3s ease-in-out;
+    z-index: 40;
+}
+.scrollmsg{
+    text-align: center;
+    display: none;
+}
+
+@media screen and (max-width: 560px) {
+    .message{
+        width: 80%;
+        text-align: center;
+    }
+    .hallHeader{
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hallHeader .hallLeft{
+        display: flex;
+        align-items: start;
+        gap: 15px;
+    }
+    .hallLeft .nameAndInfo .movieName{
+        font-size: 1.2rem;
+    }
+    .hallLeft .nameAndInfo .ticket-summary{
+        display: block;
+    }
+    .nameAndInfo .ticket-summary div{
+        display: inline;
+        margin-right: 5px;
+    }
+    .hallLeft .backIcon{
+        font-size: 1.1rem;
+        background-color: #ffffff60;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50px;
+    }
+    .backIcon .alink{
+        color: #1F2533;
+    }
+
+    .seatandticket{
+        justify-content: space-between;
+        width: 100%;
+    }
+    .seatandticket .seatnocont{
+        color: #ffd000;
+    }
+    .showTimeheader{
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+    .showTimeheader .showTiming{
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .showTimeheader .boxInfoCont{
+        width: 100%;
+    }
+    /* .theatre-system{
+        height: 65vh;
+    } */
+    .theatre-system .screen img{
+        width: 100%;
+    }
+    .seatContainer{
+        overflow-x: scroll;
+        width: 80%;
+        padding: 40px 0px 20px 0px;
+    }
+    .seatContainer .boxRow{
+        justify-content: left;
+    }
+    .boxRow .alphbox{
+        position:fixed;
+        left: 0%;
+    }
+    .seatPrice{
+        left: 0%;
+        top: -55%;
+        font-size: 0.8rem;
+    }
+    .scrollmsg{
+        display: block;
+        margin-top: -20px;
+        color: #808080;
+    }
+    .payBtnCont{
+        background-color: transparent;
+        border: none;
+        position: static;
+    }
+}
